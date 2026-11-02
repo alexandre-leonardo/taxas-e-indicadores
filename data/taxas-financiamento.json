@@ -57,7 +57,7 @@
   "classeMedia": 10,
   "indexers": {
     "trMonthlyPct": 0.1616,
-    "poupancaMonthlyPct": 0.5964
+    "poupancaMonthlyPct": 0.67
   },
   "cotaMaxima": {
     "sbpe": {
@@ -114,9 +114,9 @@
   "meta": {
     "sourceUrl": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts",
     "sourceName": "Ministério das Cidades — MCMV Linha Financiada",
-    "retrievedAt": "2026-10-26T17:15:01.729Z",
-    "publishedAt": "28/06/2026",
-    "contentHash": "3b60290ef79ad2eb4213ff20358c727aa82ef8057ab92853afd49bae609b0adf",
+    "retrievedAt": "2026-11-02T20:42:29.628Z",
+    "publishedAt": "28/10/2026",
+    "contentHash": "b5793b7dec5f6ddc534a3be51eae93a36b1a207ab793687f1e04617991dddcb6",
     "rulesStale": false
   }
 }
