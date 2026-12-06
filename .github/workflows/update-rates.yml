@@ -30,10 +30,12 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
 
       - name: Atualizar painel de índices (BCB SGS)
+        if: always() # gov.br fora (timeout a partir do runner, 23 e 30/11) não pode congelar os índices do BCB
         run: npm run indices
         continue-on-error: true # desacopla: falha aqui nunca derruba o commit das taxas
 
       - name: Commit + push + purge jsDelivr (se mudou)
+        if: always() # a raspagem só grava o JSON de taxas se chegou ao fim; falha nela não suja o commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
