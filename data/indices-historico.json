@@ -3218,7 +3218,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 0.2
+          "valor": 0.25
         }
       ]
     },
@@ -6964,6 +6964,10 @@
         {
           "mes": "2026-10",
           "valor": 0.37
+        },
+        {
+          "mes": "2026-11",
+          "valor": 0.19
         }
       ]
     },
@@ -10971,7 +10975,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 0.15
+          "valor": 0.2
         }
       ]
     }
@@ -10980,7 +10984,7 @@
     "fonte": "BCB SGS (api.bcb.gov.br)",
     "sourceUrl": "https://api.bcb.gov.br/dados/serie/bcdata.sgs",
     "desde": "2001-01",
-    "atualizadoEm": "2026-12-06T13:41:52.276Z",
-    "contentHash": "76ef36756d0caaa1793874f0e7b740f98b495fbe90bfd10b2526a79dd9326ab4"
+    "atualizadoEm": "2026-12-08T00:25:45.576Z",
+    "contentHash": "42ba65876b5914a1e3b8d46c5c81d443931478d4195f94d78cf7129a54195302"
   }
 }
